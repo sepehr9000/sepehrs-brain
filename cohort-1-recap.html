@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Recap of AI Scouts Cohort #1: Complete beginners launched AI apps in 5 weeks. Discover the top projects, student reviews, and what's next.">
+    <title>Cohort #1 Recap: A Journey of Innovation - AI Scouts</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #fff;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 3em;
+            padding-bottom: 2em;
+            border-bottom: 3px solid #f0f0f0;
+        }
+
+        h1 {
+            font-size: 3em;
+            line-height: 1.2;
+            margin-bottom: 0.3em;
+            color: #111;
+            font-weight: 800;
+        }
+
+        .date {
+            color: #666;
+            font-size: 1.1em;
+            margin-bottom: 2em;
+            display: block;
+        }
+
+        .sponsor-badge {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px 30px;
+            border-radius: 12px;
+            display: inline-block;
+            margin: 20px 0;
+            font-weight: 600;
+        }
+
+        .lead {
+            font-size: 1.3em;
+            line-height: 1.6;
+            color: #444;
+            margin: 2em 0;
+            font-weight: 400;
+        }
+
+        h2 {
+            font-size: 2em;
+            margin-top: 2.5em;
+            margin-bottom: 1em;
+            color: #111;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        h3 {
+            font-size: 1.4em;
+            margin-top: 1.5em;
+            margin-bottom: 0.8em;
+            color: #222;
+            font-weight: 600;
+        }
+
+        p {
+            margin-bottom: 1.2em;
+            font-size: 1.05em;
+        }
+
+        .projects-grid {
+            display: grid;
+            gap: 25px;
+            margin: 2em 0;
+        }
+
+        .project-card {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            border-radius: 12px;
+            padding: 25px;
+            border-left: 5px solid #667eea;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+
+        .project-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 15px;
+        }
+
+        .project-rank {
+            font-size: 2em;
+            font-weight: 800;
+        }
+
+        .project-name {
+            font-size: 1.8em;
+            font-weight: 700;
+            color: #111;
+        }
+
+        .project-creator {
+            font-size: 1.1em;
+            color: #555;
+            margin-bottom: 10px;
+        }
+
+        .project-description {
+            font-size: 1.05em;
+            color: #333;
+            margin: 15px 0;
+            line-height: 1.6;
+        }
+
+        .demo-link {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background 0.2s;
+        }
+
+        .demo-link:hover {
+            background: #5568d3;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            margin: 3em 0;
+        }
+
+        .stat-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 3em;
+            font-weight: 800;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        .stat-label {
+            font-size: 1.1em;
+            opacity: 0.95;
+        }
+
+        .highlight-box {
+            background: #f9f5ff;
+            border-left: 4px solid #9f7aea;
+            padding: 25px;
+            margin: 2em 0;
+            border-radius: 8px;
+        }
+
+        .mvs-card {
+            background: linear-gradient(135deg, #ffeaa7 0%, #fdcb6e 100%);
+            padding: 30px;
+            border-radius: 12px;
+            margin: 2em 0;
+            border-left: 5px solid #f39c12;
+        }
+
+        .review-card {
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 25px;
+            margin: 20px 0;
+            border-left: 4px solid #667eea;
+        }
+
+        .review-text {
+            font-style: italic;
+            color: #444;
+            margin-bottom: 15px;
+            font-size: 1.05em;
+            line-height: 1.7;
+        }
+
+        .review-author {
+            font-weight: 700;
+            color: #667eea;
+            margin-bottom: 5px;
+        }
+
+        .review-role {
+            color: #666;
+            font-size: 0.95em;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin: 2em 0;
+        }
+
+        .feature-card {
+            background: white;
+            border: 2px solid #e1e8ed;
+            border-radius: 10px;
+            padding: 25px;
+            text-align: center;
+            transition: border-color 0.2s;
+        }
+
+        .feature-card:hover {
+            border-color: #667eea;
+        }
+
+        .feature-icon {
+            font-size: 3em;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .cta-section {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 50px;
+            border-radius: 16px;
+            text-align: center;
+            margin: 4em 0;
+        }
+
+        .cta-button {
+            background: white;
+            color: #667eea;
+            padding: 15px 40px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.2em;
+            display: inline-block;
+            margin-top: 20px;
+            transition: transform 0.2s;
+        }
+
+        .cta-button:hover {
+            transform: scale(1.05);
+        }
+
+        ul {
+            margin: 1em 0;
+            padding-left: 2em;
+        }
+
+        li {
+            margin-bottom: 0.8em;
+            font-size: 1.05em;
+        }
+
+        strong {
+            color: #111;
+            font-weight: 600;
+        }
+
+        a {
+            color: #667eea;
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            transition: border-color 0.2s;
+        }
+
+        a:hover {
+            border-bottom-color: #667eea;
+        }
+
+        .video-container {
+            margin: 2em 0;
+            text-align: center;
+        }
+
+        footer {
+            margin-top: 4em;
+            padding-top: 2em;
+            border-top: 2px solid #e1e8ed;
+            text-align: center;
+            color: #666;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px 15px;
+            }
+
+            h1 {
+                font-size: 2em;
+            }
+
+            h2 {
+                font-size: 1.6em;
+            }
+
+            .lead {
+                font-size: 1.1em;
+            }
+
+            .stat-number {
+                font-size: 2.5em;
+            }
+
+            .cta-section {
+                padding: 30px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Cohort #1 Recap: A Journey of Innovation</h1>
+            <span class="date">September 20, 2025</span>
+            <div class="sponsor-badge">
+                Proudly Sponsored By Cognition Labs 🚀
+            </div>
+        </header>
+
+        <main>
+            <p class="lead">
+                <strong>Can a complete beginner launch an AI app in 5 weeks?</strong>
+            </p>
+
+            <p>This was the goal of our inaugural AI Scouts cohort. We had students of all ages join us, from 10 years old to people in their 50s, and the results were fascinating. Check out some of the standout projects below.👇</p>
+
+            <p>Thanks to our sponsor Cognition Labs, we were able to keep the program completely FREE and award $2,000 in prizes to the top projects.</p>
+
+            <div class="video-container">
+                <h3>Cohort #1 Recap Video</h3>
+                <p><em>[Video content would be embedded here]</em></p>
+            </div>
+
+            <h2>🏅 Top 5 Student Projects</h2>
+
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-header">
+                        <span class="project-rank">#1</span>
+                        <div>
+                            <div class="project-name">Promptly</div>
+                            <div class="project-creator">Harnoor 🥇</div>
+                        </div>
+                    </div>
+                    <p class="project-description">
+                        Promptly is an AI writing coach that helps students practice with real prompts under timed conditions, giving instant feedback to build stronger writing and critical thinking skills.
+                    </p>
+                    <a href="#" class="demo-link">View Demo</a>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <span class="project-rank">#2</span>
+                        <div>
+                            <div class="project-name">GoJo</div>
+                            <div class="project-creator">Kaylee 🥈</div>
+                        </div>
+                    </div>
+                    <p class="project-description">
+                        GoJo is a website that helps you find a college major and careers are yourself through your goals, priorities, and interests.
+                    </p>
+                    <a href="#" class="demo-link">View Demo</a>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <span class="project-rank">#3</span>
+                        <div>
+                            <div class="project-name">QuickER</div>
+                            <div class="project-creator">Anthony 🥉</div>
+                        </div>
+                    </div>
+                    <p class="project-description">
+                        QuickER is a mobile-friendly AI app that finds the fastest hospital in real time, not just the closest, using traffic-aware routing, filters, and a built-in health assistant chatbot.
+                    </p>
+                    <a href="#" class="demo-link">View Demo</a>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <span class="project-rank">#4</span>
+                        <div>
+                            <div class="project-name">AutoTok</div>
+                            <div class="project-creator">Ayush 🏅</div>
+                        </div>
+                    </div>
+                    <p class="project-description">
+                        AutoTok is a centralized platform built for TikTok Shop creators to boost sales and enhance their video content.
+                    </p>
+                    <a href="#" class="demo-link">View Demo</a>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <span class="project-rank">#5</span>
+                        <div>
+                            <div class="project-name">Story Sprout</div>
+                            <div class="project-creator">Jen 🏅</div>
+                        </div>
+                    </div>
+                    <p class="project-description">
+                        Story Sprout is a kid-friendly web app where children co-create choose-your-own-adventure tales with AI, guiding the story one choice at a time.
+                    </p>
+                    <a href="#" class="demo-link">View Demo</a>
+                </div>
+            </div>
+
+            <h2>🏆 Most Valuable Scout Award</h2>
+
+            <div class="mvs-card">
+                <h3>Moiz Rehman 🏆</h3>
+                <p><strong>Most Valuable Scout</strong></p>
+                <p>Moiz consistently helped other members with their projects throughout the semester, spending hours debugging issues with fellow students. So much so that he almost didn't have time to finish his own project!</p>
+                <p style="margin-top: 20px;"><em>What is the Most Valuable Scout Award?</em><br>
+                The Most Valuable Scout Award recognizes the student who went above and beyond in supporting their fellow cohort members throughout the program.</p>
+            </div>
+
+            <h2>By the Numbers</h2>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <span class="stat-number">1500+</span>
+                    <span class="stat-label">Applications</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">6.4%</span>
+                    <span class="stat-label">Acceptance Rate</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">74</span>
+                    <span class="stat-label">NPS Rating</span>
+                </div>
+            </div>
+
+            <h2>💜 Why the success?</h2>
+
+            <p>This wasn't just an AI learning curriculum. As you'll see in a lot of the reviews, while we taught the latest AI tools, that is purely what we taught them as. <strong>Tools.</strong> Tools to achieve something bigger. Something that the student is passionate about. We also touched on how to figure out what problems you want to solve in the world, start thinking creatively, and even how to start marketing what you build so the world can see it. But most importantly, we practiced the importance of community and helping one another. In fact, to graduate, each scout had to earn a community badge which involved going out of their way to help three other members in the program. As one of our students put it best, <em>"By the end, it really felt like family."</em> And that, not the AI projects, is why this cohort was a success. 💜</p>
+
+            <p>But if you are interested in the technical aspects, we taught software basics, frontend, backend, APIs, and tools such as Lovable, Devin, GitHub, Supabase, and more.</p>
+
+            <h2>☺️ Shared by Amazing People & Organizations</h2>
+
+            <p><em>(Note: None of the following individuals or organizations are affiliated with AI Scouts. We're just incredibly grateful they chose to share our program!)</em></p>
+
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <span class="feature-icon">📱</span>
+                    <h3>Sabrina Ramonov</h3>
+                    <p>Social Media</p>
+                    <p><small>@sabrina_ramonov featuring AI Scouts bootcamp</small></p>
+                </div>
+                <div class="feature-card">
+                    <span class="feature-icon">📧</span>
+                    <h3>Steph the Founder's Newsletter</h3>
+                    <p>Featured in "cool stuff y'all are building" by @stephthefounder</p>
+                </div>
+                <div class="feature-card">
+                    <span class="feature-icon">🎓</span>
+                    <h3>UC Berkeley's Newsletter</h3>
+                    <p>Featured in SCET Insider - September 15th Edition</p>
+                </div>
+            </div>
+
+            <h2>⭐ Student Reviews</h2>
+
+            <div class="review-card">
+                <p class="review-text">"This is an amazing experience. 20/5 would definitely do this 10 times over. The lessons were great easy to talk and they are so friendly and inspiring. Seriously if you are seeing this and haven't done it yet you need to do it now."</p>
+                <div class="review-author">Josh-Anthony</div>
+                <div class="review-role">Cohort 1 Student</div>
+            </div>
+
+            <div class="review-card">
+                <p class="review-text">"Being part of AI Scouts has been one of the most inspiring experiences I've had. Through Sepehr and the team's countless hours of efforts, students with zero prior technical experience were able to launch full-stack apps with 100 users in a span of..."</p>
+                <div class="review-author">Hriday</div>
+                <div class="review-role">Cohort 1 Student</div>
+            </div>
+
+            <div class="review-card">
+                <p class="review-text">"Simply spectacular! I did not have high expectations given that this is a free programme but the programme really blew my expectations out of the water! The community is amazing, the sessions are interactive and fun and the staff and cohort leads are..."</p>
+                <div class="review-author">Alden</div>
+                <div class="review-role">Cohort 1 Student</div>
+            </div>
+
+            <p style="text-align: center; margin-top: 20px;">
+                <a href="#">View All (46)</a>
+            </p>
+
+            <h2>👀 What's Next?</h2>
+
+            <p>And that's a wrap for Cohort 1! What a journey it's been. Our students accomplished so much in just five weeks, and we couldn't be prouder. But this is only the beginning. Cohort 2 is on the horizon, and we're excited to grow the program to support even more people. Interested? Apply below. And if you want to sponsor or partner, reach out to us at info@aiscouts.org.</p>
+
+            <div class="cta-section">
+                <h2 style="color: white; margin-top: 0;">Ready to Join the Next Cohort?</h2>
+                <p style="font-size: 1.2em; margin: 20px 0;">Applications are now open for Cohort 2</p>
+                <a href="#" class="cta-button">Apply for Cohort 2 - Starting Nov 11th</a>
+            </div>
+        </main>
+
+        <footer>
+            <p>Generated with Claude Code | AI Scouts © 2025</p>
+            <p><a href="mailto:info@aiscouts.org">info@aiscouts.org</a></p>
+        </footer>
+    </div>
+</body>
+</html>
